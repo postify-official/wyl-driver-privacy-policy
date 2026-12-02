@@ -1,9 +1,88 @@
-import java.util.Properties
-import java.io.FileInputStream
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – WYL Driver</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#5b6470;--line:#e3e6ea;--ph:#fff3bf}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#e8eaed;--muted:#9aa3ad;--line:#2a2f36;--ph:#4a3f00}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:780px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2rem;margin:0 0 4px}h2{font-size:1.25rem;margin:2.2em 0 .4em;border-top:1px solid var(--line);padding-top:1.2em}
+p,li{margin:.5em 0}.muted{color:var(--muted)}
+.ph{background:var(--ph);padding:0 4px;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="muted">WYL Driver (Android app) · Effective date: 1 December 2026</p>
 
-val keystoreProperties = Properties()
-val keystorePropertiesFile = rootProject.file("key.properties")
+<p>This policy explains how <span class="ph">[COMPANY LEGAL NAME]</span> (“<b>WYL</b>”, “we”, “us”) collects and uses personal data when you use the <b>WYL Driver</b> app, which lets independent drivers, fleet owners and fleet drivers receive ride requests, carry out trips and get paid. We are the data controller.</p>
+<p><b>Contact:</b> <span class="ph">[PRIVACY EMAIL]</span> · <span class="ph">[REGISTERED ADDRESS, COUNTRY]</span></p>
 
-if (keystorePropertiesFile.exists()) {
-    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
-}
+<h2>1. Data we collect</h2>
+<div class="wrap"><table>
+<tr><th>Category</th><th>What</th><th>Why</th></tr>
+<tr><td>Account &amp; identity</td><td>First and last name, phone number, email address, date of birth, home address (street, postal code, city), profile photo, password (stored by our authentication provider, never readable by us)</td><td>Create and secure your account, verify that you are a real, eligible driver, contact you</td></tr>
+<tr><td>Verification documents</td><td>Photos of your driving licence (front/back), taxi driver permit, national ID card (front/back). Vehicle owners and fleet owners also upload taxi operator licence, company registration, vehicle registration, vehicle insurance and taximeter information</td><td>Legal and safety checks required for taxi/ride-hailing service; approval of drivers and vehicles</td></tr>
+<tr><td>Vehicle &amp; business details</td><td>Vehicle make, model, year, plate, seats, fuel type; company name and organisation number (fleet owners); fleet invitation code</td><td>Match you to suitable ride categories; manage fleets</td></tr>
+<tr><td>Payout &amp; financial data</td><td>Account holder name and IBAN/bank account, identity details required for payouts, earnings, trip fares, tips, commissions, balances and payout history</td><td>Pay you, comply with accounting and anti-money-laundering rules. Bank and identity details for payouts are processed by <b>Stripe</b></td></tr>
+<tr><td>Precise location</td><td>Your device’s GPS location <b>while you are online</b>, including while the app is in the background or the screen is off (the app shows a persistent notification when this is active). Not collected when you are offline</td><td>Show you on the map, dispatch nearby ride requests, let passengers see your approach, navigate and record trips, safety and dispute handling</td></tr>
+<tr><td>Trip data</td><td>Pickup and drop-off places, route, distance, time, fare, ratings, cancellations, trip status and PIN verification</td><td>Provide and bill rides, resolve disputes, prevent fraud, calculate earnings</td></tr>
+<tr><td>Messages &amp; voice</td><td>Text and voice messages you send to a passenger in a trip chat (the microphone is used only when you record a voice message)</td><td>Let driver and passenger coordinate the trip; safety</td></tr>
+<tr><td>Emergency contact (optional)</td><td>Name and phone number of a person you choose</td><td>Safety. Please make sure that person agrees to be listed</td></tr>
+<tr><td>Device &amp; technical</td><td>Push-notification token, device/app identifiers handled by Firebase, language and theme settings, a locally stored sign-up draft (without bank details)</td><td>Send ride requests and status notifications, keep the app working, remember your preferences</td></tr>
+</table></div>
+<p>We do not use advertising SDKs and we do not sell your personal data.</p>
+
+<h2>2. Legal bases (EU/EEA GDPR)</h2>
+<ul>
+<li><b>Contract</b> – to register you, dispatch rides, calculate and pay earnings.</li>
+<li><b>Legal obligation</b> – taxi-licence checks, accounting, tax and anti-money-laundering rules.</li>
+<li><b>Legitimate interests</b> – security, fraud prevention, safety and improving the service.</li>
+<li><b>Consent</b> – device location permission, microphone access, notifications and optional emergency contact. You can withdraw consent in your phone settings at any time; some features (such as going online) then stop working.</li>
+</ul>
+
+<h2>3. Who we share data with</h2>
+<ul>
+<li><b>Passengers</b> on your trip: your first name, photo, vehicle details and plate, rating, and your live location during the trip.</li>
+<li><b>Your fleet owner</b> (if you drive for a fleet): your name, contact details, document status, trips and earnings related to that fleet. Fleet owners likewise are visible to their drivers as needed.</li>
+<li><b>Service providers (processors)</b>: Google Firebase (authentication including SMS verification, database, file storage, cloud functions, push notifications), Google Maps Platform (maps and routing) and Stripe (payouts and identity verification for payments). They process data on our instructions or under their own terms: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://stripe.com/privacy">Stripe</a>.</li>
+<li><b>Authorities and advisers</b> where the law requires, or to protect rights, safety and property.</li>
+<li><b>Business transfer</b> – if WYL is merged or sold, data may transfer to the successor under this policy.</li>
+</ul>
+<p>Our staff can see your documents and profile only to the extent needed for verification, support and compliance.</p>
+
+<h2>4. International transfers</h2>
+<p>Our providers may process data outside your country, including outside the EU/EEA. Where required we rely on safeguards such as the EU Standard Contractual Clauses or adequacy decisions.</p>
+
+<h2>5. How long we keep data</h2>
+<ul>
+<li>Account, profile and documents: while your account is active, then deleted or anonymised within <b>30 days</b> of a verified deletion request, except as below.</li>
+<li>Rejected applications: deleted within <span class="ph">[90]</span> days.</li>
+<li>Trip, earnings and payout records: kept for the period required by accounting, tax and taxi-regulation law (for example five years under Norwegian bookkeeping rules), then deleted.</li>
+<li>Location: live location is overwritten as you move and removed when you go offline; trip route data is kept only as long as needed for safety, disputes and legal duties.</li>
+<li>Chat and voice messages: kept for <span class="ph">[90]</span> days after the trip unless needed for a complaint or investigation.</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>You may ask us to access, correct, delete or export your data, to restrict or object to certain processing, and to withdraw consent. Write to <span class="ph">[PRIVACY EMAIL]</span> or delete your account directly in the app (Profile → Delete account); see also <a href="delete-account.html">how to delete your account</a>. We reply within 30 days. You may also complain to your data-protection authority (in Norway: <a href="https://www.datatilsynet.no">Datatilsynet</a>).</p>
+
+<h2>7. Security</h2>
+<p>Data is encrypted in transit and at rest by our cloud provider, access is restricted by authentication and role, and uploaded documents are visible only to you and authorised staff. Bank details you enter are sent to Stripe for payouts and are also kept in our access-restricted database. No system is perfectly secure; if a breach affects you we will notify you and the authorities as the law requires.</p>
+
+<h2>8. Children</h2>
+<p>WYL Driver is for people aged 18 and over (or the minimum legal age to drive a taxi in your country). We do not knowingly collect data from children.</p>
+
+<h2>9. Changes</h2>
+<p>We will update this page when our practices change and show the new effective date. For material changes we will also notify you in the app.</p>
+
+<h2>10. Contact</h2>
+<p><span class="ph">[COMPANY LEGAL NAME]</span><br><span class="ph">[REGISTERED ADDRESS, COUNTRY]</span><br><span class="ph">[PRIVACY EMAIL]</span></p>
+</main>
+</body>
+</html>
