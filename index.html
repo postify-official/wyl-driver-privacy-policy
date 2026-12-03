@@ -1,96 +1,785 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#123b5d">
-<meta name="description" content="How WYL Driver collects, uses and protects your personal data.">
-<title>Privacy Policy – WYL Driver</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23123b5d'/%3E%3Ctext x='50' y='66' font-size='44' font-family='Arial' font-weight='800' text-anchor='middle' fill='white'%3EW%3C/text%3E%3C/svg%3E">
-<style>
-:root{--bg:#f3f7fb;--card:#fff;--fg:#0f1f2e;--muted:#566879;--line:#e1e8f0;--brand:#123b5d;--accent:#1f6fb2;--tint:#eaf1f8;
---h1:#0b2942;--h2:#1f6fb2;--ok:#1f8a5b;--warn:#b26a00;--shadow:0 1px 2px rgba(15,31,46,.06),0 8px 24px rgba(15,31,46,.06)}
-@media (prefers-color-scheme:dark){:root{--bg:#0b131b;--card:#122030;--fg:#e8eef4;--muted:#9bacbc;--line:#223245;--brand:#4da2ff;--accent:#4da2ff;--tint:#152b4f;
---h1:#0a1c30;--h2:#0b3a66;--ok:#4cc38a;--warn:#f0b24a;--shadow:none}}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:56px 20px 56px;text-align:center}.hero.tall{padding-bottom:88px}
-.hero .badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 14px 6px 8px;border-radius:999px;font-weight:600;font-size:.9rem;margin-bottom:18px}
-.hero .badge i{width:26px;height:26px;border-radius:50%;background:#fff;color:#123b5d;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.8rem}
-.hero h1{margin:0 0 10px;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15;letter-spacing:-.02em}
-.hero p{margin:0 auto;max-width:620px;opacity:.9}
-.meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
-.meta span{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:.85rem}
-main{max-width:860px;margin:0 auto;padding:12px 16px 56px;position:relative}main.pull{margin-top:-52px;padding-top:0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin:16px 0;box-shadow:var(--shadow)}
-.card h2{margin:0 0 10px;font-size:1.2rem;display:flex;align-items:center;gap:10px;color:var(--fg)}
-.card h2 .n{flex:none;width:30px;height:30px;border-radius:9px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-size:.9rem;font-weight:800}
-.card p,.card li{margin:.5em 0}.card ul{padding-left:1.2em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
-.tile b{display:block;margin:6px 0 2px}.tile small{color:var(--muted);line-height:1.45;display:block}.tile .ic{font-size:1.5rem}
-.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav div{max-width:860px;margin:auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-.nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
-.nav a:hover{color:var(--accent);border-color:var(--accent)}
-table{width:100%;border-collapse:separate;border-spacing:0;font-size:.92rem;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-th{background:var(--tint);color:var(--accent);text-align:left;padding:10px 12px;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
-td{padding:11px 12px;border-top:1px solid var(--line);vertical-align:top}td:first-child{font-weight:700;white-space:nowrap}
-@media(max-width:640px){.card{padding:20px 18px}table,thead,tbody,tr,td{display:block}thead,tr:has(th){display:none}
-tr{border-top:1px solid var(--line);padding:10px 12px}tr:first-child{border-top:0}td{border:0;padding:3px 0;white-space:normal!important}
-td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:6px;font-weight:700}td:first-child::before{display:none}td:first-child{font-size:1rem;color:var(--accent)}}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:700;margin-top:6px}
-@media(prefers-color-scheme:dark){.btn{color:#0b131b}}
-.steps{counter-reset:s;list-style:none;padding:0!important}.steps li{counter-increment:s;position:relative;padding-left:42px;margin:12px 0}
-.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.85rem}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.two .card{margin:0}.ok h2{color:var(--ok)}.keep h2{color:var(--warn)}
-.note{background:var(--tint);border-radius:12px;padding:12px 14px;font-size:.92rem;margin-top:12px}
-footer{max-width:860px;margin:0 auto;padding:8px 20px 48px;text-align:center;color:var(--muted);font-size:.88rem}
-footer a{color:var(--muted)}
-</style></head><body>
-<header class="hero"><div class="badge"><i>W</i>WYL Driver</div>
-<h1>Privacy Policy</h1><p>What we collect, why we collect it, and how you stay in control. Written in plain language.</p>
-<div class="meta"><span>Android app</span><span>Effective 3 December 2026</span><span>GDPR / EEA</span></div></header>
-<nav class="nav"><div><a href="#s1">Data we collect</a><a href="#s2">Legal bases</a><a href="#s3">Who we share data with</a><a href="#s4">International transfers</a><a href="#s5">How long we keep data</a><a href="#s6">Your rights</a><a href="#s7">Security</a><a href="#s8">Children</a><a href="#s9">Changes</a><a href="#s10">Contact</a></div></nav>
-<main>
-<div class="grid">
-<div class="tile"><span class="ic">📍</span><b>Location only while online</b><small>Never collected when you are offline.</small></div>
-<div class="tile"><span class="ic">🚫</span><b>Never sold</b><small>No advertising SDKs and no data sales.</small></div>
-<div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account, any time.</small></div>
-<div class="tile"><span class="ic">🔒</span><b>Encrypted</b><small>Documents visible only to you and authorised staff.</small></div></div>
-<section class="card"><p>This policy explains how Framride (Rehman Nawaz) (“<b>WYL</b>”, “we”, “us”) collects and uses personal data when you use the <b>WYL Driver</b> app, which lets independent drivers, fleet owners and fleet drivers receive ride requests, carry out trips and get paid. We are the data controller.</p>
-<p><b>Contact:</b> <a href="mailto:framride1@gmail.com">framride1@gmail.com</a> · Grevlingvegen 12, 2030 Nannestad, Norway</p></section>
-<section class="card" id="s1"><h2><span class="n">1</span>Data we collect</h2><table>
-<tr><th>Category</th><th>What</th><th>Why</th></tr>
-<tr><td data-label="Category">Account &amp; identity</td><td data-label="What">First and last name, phone number, email address, date of birth, home address (street, postal code, city), profile photo, password (stored by our authentication provider, never readable by us)</td><td data-label="Why">Create and secure your account, verify that you are a real, eligible driver, contact you</td></tr>
-<tr><td data-label="Category">Verification documents</td><td data-label="What">Photos of your driving licence (front/back), taxi driver permit, national ID card (front/back). Vehicle owners and fleet owners also upload taxi operator licence, company registration, vehicle registration, vehicle insurance and taximeter information</td><td data-label="Why">Legal and safety checks required for taxi/ride-hailing service; approval of drivers and vehicles</td></tr>
-<tr><td data-label="Category">Vehicle &amp; business details</td><td data-label="What">Vehicle make, model, year, plate, seats, fuel type; company name and organisation number (fleet owners); fleet invitation code</td><td data-label="Why">Match you to suitable ride categories; manage fleets</td></tr>
-<tr><td data-label="Category">Payout &amp; financial data</td><td data-label="What">Account holder name and IBAN/bank account, identity details required for payouts, earnings, trip fares, tips, commissions, balances and payout history</td><td data-label="Why">Pay you, comply with accounting and anti-money-laundering rules. Bank and identity details for payouts are processed by <b>Stripe</b></td></tr>
-<tr><td data-label="Category">Precise location</td><td data-label="What">Your device’s GPS location <b>while you are online</b>, including while the app is in the background or the screen is off (the app shows a persistent notification when this is active). Not collected when you are offline</td><td data-label="Why">Show you on the map, dispatch nearby ride requests, let passengers see your approach, navigate and record trips, safety and dispute handling</td></tr>
-<tr><td data-label="Category">Trip data</td><td data-label="What">Pickup and drop-off places, route, distance, time, fare, ratings, cancellations, trip status and PIN verification</td><td data-label="Why">Provide and bill rides, resolve disputes, prevent fraud, calculate earnings</td></tr>
-<tr><td data-label="Category">Messages &amp; voice</td><td data-label="What">Text and voice messages you send to a passenger in a trip chat (the microphone is used only when you record a voice message)</td><td data-label="Why">Let driver and passenger coordinate the trip; safety</td></tr>
-<tr><td data-label="Category">Emergency contact (optional)</td><td data-label="What">Name and phone number of a person you choose</td><td data-label="Why">Safety. Please make sure that person agrees to be listed</td></tr>
-<tr><td data-label="Category">Device &amp; technical</td><td data-label="What">Push-notification token, device/app identifiers handled by Firebase, language and theme settings, a locally stored sign-up draft (without bank details)</td><td data-label="Why">Send ride requests and status notifications, keep the app working, remember your preferences</td></tr>
-</table>
-<p>We do not use advertising SDKs and we do not sell your personal data.</p></section><section class="card" id="s2"><h2><span class="n">2</span>Legal bases (EU/EEA GDPR)</h2><ul>
-<li><b>Contract</b> – to register you, dispatch rides, calculate and pay earnings.</li>
-<li><b>Legal obligation</b> – taxi-licence checks, accounting, tax and anti-money-laundering rules.</li>
-<li><b>Legitimate interests</b> – security, fraud prevention, safety and improving the service.</li>
-<li><b>Consent</b> – device location permission, microphone access, notifications and optional emergency contact. You can withdraw consent in your phone settings at any time; some features (such as going online) then stop working.</li>
-</ul></section><section class="card" id="s3"><h2><span class="n">3</span>Who we share data with</h2><ul>
-<li><b>Passengers</b> on your trip: your first name, photo, vehicle details and plate, rating, and your live location during the trip.</li>
-<li><b>Your fleet owner</b> (if you drive for a fleet): your name, contact details, document status, trips and earnings related to that fleet. Fleet owners likewise are visible to their drivers as needed.</li>
-<li><b>Service providers (processors)</b>: Google Firebase (authentication including SMS verification, database, file storage, cloud functions, push notifications), Google Maps Platform (maps and routing) and Stripe (payouts and identity verification for payments). They process data on our instructions or under their own terms: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://stripe.com/privacy">Stripe</a>.</li>
-<li><b>Authorities and advisers</b> where the law requires, or to protect rights, safety and property.</li>
-<li><b>Business transfer</b> – if WYL is merged or sold, data may transfer to the successor under this policy.</li>
-</ul>
-<p>Our staff can see your documents and profile only to the extent needed for verification, support and compliance.</p></section><section class="card" id="s4"><h2><span class="n">4</span>International transfers</h2><p>Our providers may process data outside your country, including outside the EU/EEA. Where required we rely on safeguards such as the EU Standard Contractual Clauses or adequacy decisions.</p></section><section class="card" id="s5"><h2><span class="n">5</span>How long we keep data</h2><ul>
-<li>Account, profile and documents: while your account is active, then deleted or anonymised within <b>30 days</b> of a verified deletion request, except as below.</li>
-<li>Rejected applications: deleted within 90 days.</li>
-<li>Trip, earnings and payout records: kept for the period required by accounting, tax and taxi-regulation law (for example five years under Norwegian bookkeeping rules), then deleted. When you delete your account, your name, phone number, photo and vehicle plate are removed from these records.</li>
-<li>Location: live location is overwritten as you move and removed when you go offline; trip route data is kept only as long as needed for safety, disputes and legal duties.</li>
-<li>Chat and voice messages: the messages you sent are deleted when you delete your account; otherwise they are kept for 90 days after the trip unless needed for a complaint or investigation.</li>
-</ul></section><section class="card" id="s6"><h2><span class="n">6</span>Your rights</h2><p>You may ask us to access, correct, delete or export your data, to restrict or object to certain processing, and to withdraw consent. Write to <a href="mailto:framride1@gmail.com">framride1@gmail.com</a> or delete your account directly in the app (Profile → Delete account; before your application is approved, use the Delete account button next to Sign out); see also <a href="https://postify-official.github.io/wyl-driver-account-deletion/">how to delete your account</a>. We reply within 30 days. You may also complain to your data-protection authority (in Norway: <a href="https://www.datatilsynet.no">Datatilsynet</a>).</p></section><section class="card" id="s7"><h2><span class="n">7</span>Security</h2><p>Data is encrypted in transit and at rest by our cloud provider, access is restricted by authentication and role, and uploaded documents are visible only to you and authorised staff. Bank details you enter are sent to Stripe for payouts and are also kept in our access-restricted database. No system is perfectly secure; if a breach affects you we will notify you and the authorities as the law requires.</p></section><section class="card" id="s8"><h2><span class="n">8</span>Children</h2><p>WYL Driver is for people aged 18 and over (or the minimum legal age to drive a taxi in your country). We do not knowingly collect data from children.</p></section><section class="card" id="s9"><h2><span class="n">9</span>Changes</h2><p>We will update this page when our practices change and show the new effective date. For material changes we will also notify you in the app.</p></section><section class="card" id="s10"><h2><span class="n">10</span>Contact</h2><p>Framride (Rehman Nawaz)<br>Grevlingvegen 12, 2030 Nannestad, Norway<br>framride1@gmail.com</p></section>
-<div class="card"><h2>Delete your data</h2><p>You can delete your account inside the app or by email. See the step-by-step page.</p><a class="btn" href="https://postify-official.github.io/wyl-driver-account-deletion/">How to delete my account →</a></div>
-</main><footer><p>© 2026 Framride (Rehman Nawaz) · Grevlingvegen 12, 2030 Nannestad, Norway<br>
-<a href="mailto:framride1@gmail.com">framride1@gmail.com</a> · <a href="https://postify-official.github.io/wyl-driver-account-deletion/">Account deletion</a></p></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123b5d">
+    <meta name="description" content="How WYL Driver collects, uses, shares and protects personal data.">
+    <title>Privacy Policy – WYL Driver</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23123b5d'/%3E%3Ctext x='50' y='66' font-size='44' font-family='Arial' font-weight='800' text-anchor='middle' fill='white'%3EW%3C/text%3E%3C/svg%3E">
+    <style>
+      :root {
+        --bg: #f3f7fb;
+        --card: #fff;
+        --fg: #0f1f2e;
+        --muted: #566879;
+        --line: #e1e8f0;
+        --brand: #123b5d;
+        --accent: #1f6fb2;
+        --tint: #eaf1f8;
+        --h1: #0b2942;
+        --h2: #1f6fb2;
+        --ok: #1f8a5b;
+        --warn: #b26a00;
+        --shadow: 0 1px 2px rgba(15, 31, 46, .06), 0 8px 24px rgba(15, 31, 46, .06)
+      }
+
+      @media (prefers-color-scheme:dark) {
+        :root {
+          --bg: #0b131b;
+          --card: #122030;
+          --fg: #e8eef4;
+          --muted: #9bacbc;
+          --line: #223245;
+          --brand: #4da2ff;
+          --accent: #4da2ff;
+          --tint: #152b4f;
+          --h1: #0a1c30;
+          --h2: #0b3a66;
+          --ok: #4cc38a;
+          --warn: #f0b24a;
+          --shadow: none
+        }
+      }
+
+      * {
+        box-sizing: border-box
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 76px
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased
+      }
+
+      a {
+        color: var(--accent)
+      }
+
+      .hero {
+        background: linear-gradient(135deg, var(--h1), var(--h2));
+        color: #fff;
+        padding: 56px 20px 56px;
+        text-align: center
+      }
+
+      .hero.tall {
+        padding-bottom: 88px
+      }
+
+      .hero .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, .14);
+        border: 1px solid rgba(255, 255, 255, .25);
+        padding: 6px 14px 6px 8px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: .9rem;
+        margin-bottom: 18px
+      }
+
+      .hero .badge i {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: #fff;
+        color: #123b5d;
+        display: grid;
+        place-items: center;
+        font-style: normal;
+        font-weight: 800;
+        font-size: .8rem
+      }
+
+      .hero h1 {
+        margin: 0 0 10px;
+        font-size: clamp(1.9rem, 5vw, 2.8rem);
+        line-height: 1.15;
+        letter-spacing: -.02em
+      }
+
+      .hero p {
+        margin: 0 auto;
+        max-width: 620px;
+        opacity: .9
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        margin-top: 20px
+      }
+
+      .meta span {
+        background: rgba(255, 255, 255, .14);
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-size: .85rem
+      }
+
+      main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 12px 16px 56px;
+        position: relative
+      }
+
+      main.pull {
+        margin-top: -52px;
+        padding-top: 0
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px 26px;
+        margin: 16px 0;
+        box-shadow: var(--shadow)
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 1.2rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--fg)
+      }
+
+      .card h2 .n {
+        flex: none;
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+        background: var(--tint);
+        color: var(--accent);
+        display: grid;
+        place-items: center;
+        font-size: .9rem;
+        font-weight: 800
+      }
+
+      .card p,
+      .card li {
+        margin: .5em 0
+      }
+
+      .card ul {
+        padding-left: 1.2em
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 12px;
+        margin: 16px 0
+      }
+
+      .tile {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 14px;
+        box-shadow: var(--shadow)
+      }
+
+      .tile b {
+        display: block;
+        margin: 6px 0 2px
+      }
+
+      .tile small {
+        color: var(--muted);
+        line-height: 1.45;
+        display: block
+      }
+
+      .tile .ic {
+        font-size: 1.5rem
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line)
+      }
+
+      .nav div {
+        max-width: 860px;
+        margin: auto;
+        padding: 10px 16px;
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none
+      }
+
+      .nav a {
+        white-space: nowrap;
+        text-decoration: none;
+        color: var(--muted);
+        font-size: .85rem;
+        font-weight: 600;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line)
+      }
+
+      .nav a:hover {
+        color: var(--accent);
+        border-color: var(--accent)
+      }
+
+      table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: .92rem;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden
+      }
+
+      th {
+        background: var(--tint);
+        color: var(--accent);
+        text-align: left;
+        padding: 10px 12px;
+        font-size: .8rem;
+        text-transform: uppercase;
+        letter-spacing: .04em
+      }
+
+      td {
+        padding: 11px 12px;
+        border-top: 1px solid var(--line);
+        vertical-align: top
+      }
+
+      td:first-child {
+        font-weight: 700;
+        white-space: nowrap
+      }
+
+      @media(max-width:640px) {
+        .card {
+          padding: 20px 18px
+        }
+
+        table,
+        thead,
+        tbody,
+        tr,
+        td {
+          display: block
+        }
+
+        thead,
+        tr:has(th) {
+          display: none
+        }
+
+        tr {
+          border-top: 1px solid var(--line);
+          padding: 10px 12px
+        }
+
+        tr:first-child {
+          border-top: 0
+        }
+
+        td {
+          border: 0;
+          padding: 3px 0;
+          white-space: normal !important
+        }
+
+        td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: .72rem;
+          text-transform: uppercase;
+          letter-spacing: .05em;
+          color: var(--muted);
+          margin-top: 6px;
+          font-weight: 700
+        }
+
+        td:first-child::before {
+          display: none
+        }
+
+        td:first-child {
+          font-size: 1rem;
+          color: var(--accent)
+        }
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--brand);
+        color: #fff;
+        text-decoration: none;
+        padding: 12px 20px;
+        border-radius: 12px;
+        font-weight: 700;
+        margin-top: 6px
+      }
+
+      @media(prefers-color-scheme:dark) {
+        .btn {
+          color: #0b131b
+        }
+      }
+
+      .steps {
+        counter-reset: s;
+        list-style: none;
+        padding: 0 !important
+      }
+
+      .steps li {
+        counter-increment: s;
+        position: relative;
+        padding-left: 42px;
+        margin: 12px 0
+      }
+
+      .steps li::before {
+        content: counter(s);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--tint);
+        color: var(--accent);
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: .85rem
+      }
+
+      .two {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px
+      }
+
+      .two .card {
+        margin: 0
+      }
+
+      .ok h2 {
+        color: var(--ok)
+      }
+
+      .keep h2 {
+        color: var(--warn)
+      }
+
+      .note {
+        background: var(--tint);
+        border-radius: 12px;
+        padding: 12px 14px;
+        font-size: .92rem;
+        margin-top: 12px
+      }
+
+      footer {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 8px 20px 48px;
+        text-align: center;
+        color: var(--muted);
+        font-size: .88rem
+      }
+
+      footer a {
+        color: var(--muted)
+      }
+
+      .tag {
+        display: inline-block;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: .72rem;
+        font-weight: 700;
+        white-space: nowrap
+      }
+
+      .t-dev {
+        background: #dcfce7;
+        color: #166534
+      }
+
+      .t-cloud {
+        background: #e0f2fe;
+        color: #075985
+      }
+
+      .t-3p {
+        background: #fef3c7;
+        color: #92400e
+      }
+
+      @media(prefers-color-scheme:dark) {
+        .t-dev {
+          background: #12361f;
+          color: #7ee0a5
+        }
+
+        .t-cloud {
+          background: #0f2f4d;
+          color: #8fd0ff
+        }
+
+        .t-3p {
+          background: #40300d;
+          color: #f5c875
+        }
+      }
+
+      .svc {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 12px;
+        margin-top: 10px
+      }
+
+      .svc div {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px
+      }
+
+      .svc b {
+        display: block
+      }
+
+      .svc small {
+        color: var(--muted);
+        display: block;
+        margin: 4px 0 6px;
+        line-height: 1.5
+      }
+
+      .warn {
+        background: #fff7ed;
+        border: 1px solid #fed7aa;
+        border-left: 4px solid #f97316;
+        color: #7c2d12;
+        border-radius: 12px;
+        padding: 12px 14px;
+        margin: 12px 0;
+        font-size: .92rem
+      }
+
+      @media(prefers-color-scheme:dark) {
+        .warn {
+          background: #3a2410;
+          border-color: #6b3d14;
+          color: #f6c89a
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="badge"><i>W</i>WYL Driver</div>
+      <h1>Privacy Policy</h1>
+      <p>How the WYL Driver app collects, uses, shares and protects your data, and the choices you have.</p>
+      <div class="meta"><span>Android app</span><span>Effective 3 December 2026</span><span>Last updated 3 December 2026</span><span>GDPR / Norway</span></div>
+    </header>
+    <nav class="nav">
+      <div><a href="#s1">Who we are</a><a href="#s2">Data we collect</a><a href="#s3">How we use your data</a><a href="#s4">Who we share data with</a><a href="#s5">App permissions</a><a href="#s6">Your location</a><a href="#s7">Passenger information you receive</a><a href="#s8">International transfers</a><a href="#s9">How long we keep data</a><a href="#s10">Security</a><a href="#s11">Your rights</a><a href="#s12">Delete your account</a><a href="#s13">Children</a><a href="#s14">Changes to this policy</a><a href="#s15">Contact us</a></div>
+    </nav>
+    <main>
+      <div class="grid">
+        <div class="tile"><span class="ic">📍</span><b>Location only while online</b><small>Never collected when you are offline.</small></div>
+        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>No advertising or analytics SDKs.</small></div>
+        <div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account.</small></div>
+        <div class="tile"><span class="ic">🔒</span><b>Private documents</b><small>Visible only to you and authorised staff.</small></div>
+      </div>
+      <section class="card">
+        <p><b>In plain English:</b> to approve you as a driver and run trips we need your identity, documents, vehicle details, payout details and your live location while you are online. We store them with Google Firebase, send payout details to Stripe, and show passengers only what they need for the trip. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
+      </section>
+      <section class="card" id="s1">
+        <h2><span class="n">1</span>Who we are</h2>
+        <p>The data controller for WYL Driver is <b>Framride</b> (Rehman Nawaz), Grevlingvegen 12, 2030 Nannestad, Norway. Contact: <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. Because we operate from Norway, the EU/EEA General Data Protection Regulation (GDPR) as applied in Norway governs how we handle your data, and the Norwegian Data Protection Authority (<a href="https://www.datatilsynet.no">Datatilsynet</a>) supervises us.</p>
+        <p>WYL Driver is the <b>driver-side</b> app. It lets independent drivers, fleet owners and fleet drivers register, get verified, receive ride requests, carry out trips and get paid. It is a companion to the WYL passenger app.</p>
+      </section>
+      <section class="card" id="s2">
+        <h2><span class="n">2</span>Data we collect</h2>
+        <table>
+          <tr>
+            <th>Category</th>
+            <th>What we collect</th>
+            <th>Where it is held</th>
+          </tr>
+          <tr>
+            <td data-label="Category">Account &amp; sign-in</td>
+            <td data-label="What we collect">First and last name, mobile number (verified by an SMS code), email address, password (kept by Firebase Authentication in protected form; we cannot read it), date of birth, home address (street, postal code, city), preferred language, and a random account ID.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Profile photo</td>
+            <td data-label="What we collect">The photo you take or choose as your driver photo.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Verification documents</td>
+            <td data-label="What we collect">Photos of your driving licence (front and back), taxi driver permit, ID card (front and back). Vehicle and fleet owners also upload taxi operator licence, company registration, vehicle insurance, vehicle registration and taximeter information.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Vehicle &amp; business details</td>
+            <td data-label="What we collect">Vehicle make, model, year, plate, seats and similar details; company name and organisation number (fleet owners); fleet invitations and membership.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Payout &amp; financial data</td>
+            <td data-label="What we collect">Account holder name and IBAN, earnings, trip fares, tips, commissions, balances and payout history. For payouts we send Stripe your name, date of birth, address, phone, email, IBAN, an ID document image, and the IP address and device type recorded when you accept Stripe’s terms.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span> <span class="tag t-3p">Third party</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Precise location</td>
+            <td data-label="What we collect">Your GPS position <b>while you are online</b>, including when the app is in the background or the screen is off (a persistent notification is shown). It updates roughly every 15 metres or 5 seconds as you move. Nothing is collected while you are offline.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Trip data</td>
+            <td data-label="What we collect">Pickup and drop-off places, distance, time, fare, status, cancellations, ride PIN checks and ratings or feedback where the service provides them.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Passenger information you receive</td>
+            <td data-label="What we collect">For a trip you accept: the passenger’s name, phone number, pickup and drop-off addresses and locations. See section 6.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Messages &amp; voice notes</td>
+            <td data-label="What we collect">Text and voice notes in the trip chat. Voice is recorded with your microphone only when you press record, saved briefly on your device, and sent as part of the chat message.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Emergency contact (optional)</td>
+            <td data-label="What we collect">Details of a person you choose, such as a name and phone number. Make sure that person agrees.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Notifications &amp; technical data</td>
+            <td data-label="What we collect">Push-notification token, device and app identifiers handled by Firebase, sign-in and security logs, and short server logs of actions on your account (for example “application submitted”) used to run and protect the service.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Settings &amp; sign-up draft</td>
+            <td data-label="What we collect">Language, light/dark theme, your preferred sign-in method and country code, whether you accepted the location notice, and an unfinished sign-up form. The draft never includes your password or bank details.</td>
+            <td data-label="Where it is held"><span class="tag t-dev">On device</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Deletion record</td>
+            <td data-label="What we collect">When you delete your account we keep an anonymous record (account ID, date, and a few yes/no flags) to prove the deletion happened. It holds no name, phone or email.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
+          </tr>
+        </table>
+        <div class="note"><b>What we do not use:</b> advertising, advertising IDs, analytics or crash-reporting SDKs, or data sales. We do not collect your contacts, photos library, or location while you are offline.</div>
+      </section>
+      <section class="card" id="s3">
+        <h2><span class="n">3</span>How we use your data and why</h2>
+        <table>
+          <tr>
+            <th>Purpose</th>
+            <th>Data</th>
+            <th>Legal basis (GDPR)</th>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Create and secure your account; verify your phone and identity</td>
+            <td data-label="Data">Account, phone, documents</td>
+            <td data-label="Legal basis (GDPR)">Contract; legal obligation (taxi licensing)</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Approve drivers and vehicles</td>
+            <td data-label="Data">Documents, vehicle and business details</td>
+            <td data-label="Legal basis (GDPR)">Legal obligation; legitimate interest (safety)</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Show you on the map, send ride requests, navigate, run trips</td>
+            <td data-label="Data">Location, trip data, passenger information</td>
+            <td data-label="Legal basis (GDPR)">Contract</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Pay you, keep accounts, prevent money-laundering and fraud</td>
+            <td data-label="Data">Financial data, trips, Stripe data</td>
+            <td data-label="Legal basis (GDPR)">Contract; legal obligation; legitimate interest</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Trip chat and notifications</td>
+            <td data-label="Data">Messages, voice notes, push token</td>
+            <td data-label="Legal basis (GDPR)">Contract; legitimate interest</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Safety, disputes, support and security</td>
+            <td data-label="Data">Trip and location data, logs</td>
+            <td data-label="Legal basis (GDPR)">Legitimate interest; legal obligation</td>
+          </tr>
+          <tr>
+            <td data-label="Purpose">Use of device location, microphone, camera/photos and notifications</td>
+            <td data-label="Data">Device permissions</td>
+            <td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td>
+          </tr>
+        </table>
+        <p><b>Automatic matching.</b> Ride requests are offered automatically to eligible, free drivers who are online and within <b>15 km</b> of the pickup, nearest first. This decides who receives an offer; you may decline, and it has no legal effect on you. A person can review any decision on request.</p>
+      </section>
+      <section class="card" id="s4">
+        <h2><span class="n">4</span>Who we share data with</h2>
+        <ul>
+          <li><b>Passengers on your trip:</b> your first name, photo, vehicle and plate, rating (if shown), and your live location until the trip ends.</li>
+          <li><b>Your fleet owner</b> (if you drive for a fleet): your name, contact details, document status, trips and earnings linked to that fleet.</li>
+          <li><b>Service providers</b> that process data for us or under their own terms (below).</li>
+          <li><b>Authorities and advisers</b> where the law requires, or to protect rights, safety and property.</li>
+          <li><b>A successor</b> if the business is sold or merged, under this policy.</li>
+        </ul>
+        <div class="svc">
+          <div><b>Google Firebase</b><small>Authentication (including SMS codes), Firestore database, file storage, Cloud Functions (Belgium), push notifications.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Google Maps</b><small>Maps in the app. When you tap Navigate, the destination is sent to Google Maps on your device or browser.</small><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Stripe</b><small>Driver payout accounts, identity and bank verification, and payments.</small><a href="https://stripe.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Zippopotam.us</b><small>Address helper: only the postal code you type is sent, to look up the city. No name or other data.</small><a href="https://www.zippopotam.us" target="_blank" rel="noopener">Website →</a></div>
+        </div>
+        <p>Our staff see your documents and profile only as needed for verification, support and compliance.</p>
+      </section>
+      <section class="card" id="s5">
+        <h2><span class="n">5</span>App permissions</h2>
+        <ul>
+          <li><b>Location (precise and approximate)</b> and <b>foreground service (location)</b>: to find ride requests near you and keep trips working with the screen off. Used only while you are online.</li>
+          <li><b>Notifications:</b> ride requests, status changes and account messages.</li>
+          <li><b>Microphone:</b> only to record a voice note when you press record.</li>
+          <li><b>Camera / photos:</b> when you choose to take or pick a document or profile photo, the app uses your device camera or photo picker and receives only the pictures you select.</li>
+          <li><b>Internet and network state:</b> to talk to our servers and providers.</li>
+          <li>Standard system permissions that notification components use, such as keeping reminders working after a restart.</li>
+        </ul>
+        <p>You can change any permission in Android Settings → Apps → WYL Driver → Permissions. Without location you cannot go online.</p>
+      </section>
+      <section class="card" id="s6">
+        <h2><span class="n">6</span>Your location</h2>
+        <p>Location is the most sensitive data the app uses, so we explain it in plain terms. Before Android asks for permission, the app shows a notice describing this use and asks you to agree.</p>
+        <ul>
+          <li>It is collected only when you tap <b>Go online</b>, and stops when you go offline or close the session.</li>
+          <li>While online it is collected even if the app is in the background; Android shows a notification so you always know.</li>
+          <li>It is used to match you with nearby passengers, show your approach to the passenger, navigate, and keep trip records for safety and disputes.</li>
+          <li>Your current position is overwritten as you move and removed when you go offline.</li>
+        </ul>
+      </section>
+      <section class="card" id="s7">
+        <h2><span class="n">7</span>Passenger information you receive</h2>
+        <p>To complete a trip you can see the passenger’s name, phone number and trip locations. This is the passenger’s personal data and is provided only for that trip. You must:</p>
+        <ul>
+          <li>use it only to complete the trip and for safety;</li>
+          <li>not copy, store, share, sell or publish it, and not contact the passenger afterwards except about that trip;</li>
+          <li>report any misuse to us.</li>
+        </ul>
+        <p>Breaking these rules can lead to suspension and may be unlawful.</p>
+      </section>
+      <section class="card" id="s8">
+        <h2><span class="n">8</span>International transfers</h2>
+        <p>Google and Stripe may process data in the United States and other countries outside the EU/EEA. Where this happens we rely on safeguards recognised by the GDPR, such as the EU–US Data Privacy Framework or Standard Contractual Clauses, under those providers’ data-processing terms.</p>
+      </section>
+      <section class="card" id="s9">
+        <h2><span class="n">9</span>How long we keep data</h2>
+        <table>
+          <tr>
+            <th>Data</th>
+            <th>Kept for</th>
+          </tr>
+          <tr>
+            <td data-label="Data">Account, profile and documents</td>
+            <td data-label="Kept for">While your account is active; deleted when you delete your account (see section 11)</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Rejected or abandoned applications</td>
+            <td data-label="Kept for">Deleted within 90 days</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Trip, earnings and payout records</td>
+            <td data-label="Kept for">The period required by accounting, tax and taxi-regulation law (for example five years under Norwegian bookkeeping rules), then deleted. After you delete your account your name, phone, photo and plate are removed from them.</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Live location</td>
+            <td data-label="Kept for">Overwritten as you move; removed when you go offline</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Chat and voice messages</td>
+            <td data-label="Kept for">Messages you sent are deleted with your account; otherwise kept up to 90 days after the trip unless needed for a complaint or investigation</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Sign-up draft and settings</td>
+            <td data-label="Kept for">On your device until you submit, sign out or uninstall</td>
+          </tr>
+          <tr>
+            <td data-label="Data">Deletion record (no personal data)</td>
+            <td data-label="Kept for">Kept as proof of deletion</td>
+          </tr>
+        </table>
+      </section>
+      <section class="card" id="s10">
+        <h2><span class="n">10</span>Security</h2>
+        <ul>
+          <li><b>Encryption:</b> all traffic uses HTTPS/TLS and cleartext traffic is disabled; data is encrypted at rest by our cloud provider.</li>
+          <li><b>Access control:</b> database and file-storage rules let you read and change only your own records; staff access is limited to authorised administrators.</li>
+          <li><b>Documents:</b> stored in private storage, visible only to you and authorised staff.</li>
+          <li><b>Passwords:</b> handled by Firebase Authentication; we never see them. Deleting your account requires you to confirm your password.</li>
+          <li><b>On the device:</b> Android cloud backup of app data is turned off.</li>
+          <li><b>Alerts:</b> admin notifications contain no personal data, only an ID.</li>
+          <li><b>Payments:</b> bank and identity checks for payouts are handled by Stripe.</li>
+          <li><b>Breaches:</b> if a breach puts your rights at risk we will notify you and Datatilsynet as the law requires, within 72 hours where applicable.</li>
+        </ul>
+        <p>No system is completely secure. Keep your phone updated, use a screen lock and never share your password or login codes.</p>
+      </section>
+      <section class="card" id="s11">
+        <h2><span class="n">11</span>Your rights</h2>
+        <p>Under the GDPR you may ask us to <b>access</b>, <b>correct</b>, <b>delete</b> or <b>export</b> your data, <b>restrict</b> or <b>object</b> to processing, and <b>withdraw consent</b> at any time. Email <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. We may need to confirm your identity, we answer within one month and the service is free. Some records must be kept by law. You may complain to <a href="https://www.datatilsynet.no">Datatilsynet</a> or your local data-protection authority.</p>
+      </section>
+      <section class="card" id="s12">
+        <h2><span class="n">12</span>Delete your account</h2>
+        <p>In the app go to <b>Profile → Delete account</b> (or the Delete account button next to <b>Sign out</b> if you are not yet approved), enter your password and confirm. Or email us; see our <a href="https://postify-official.github.io/wyl-driver-account-deletion/" target="_blank" rel="noopener">account deletion page</a>.</p>
+        <p><b>Deleted:</b> profile, contact details, photo, documents, emergency contact, location, push tokens, statistics, trip copy, bank and payout details, the messages you sent, your fleet (if you own one), and your sign-in account. We also try to close your Stripe payout account.</p>
+        <p><b>Kept:</b> ride, payment and ledger records the law requires us to keep, with your name, phone, photo and plate removed, plus the anonymous deletion record. Stripe may keep its own records under its legal duties.</p>
+        <p><b>Not possible while:</b> a trip is running, earnings or commission are unsettled, or your fleet still has other drivers. If the same login is also used in the WYL passenger app, only the driver data is deleted and the login stays.</p>
+      </section>
+      <section class="card" id="s13">
+        <h2><span class="n">13</span>Children</h2>
+        <p>WYL Driver is only for people aged 18 or over who are legally allowed to drive a taxi. We do not knowingly collect data from children; if we learn we have, we delete it.</p>
+      </section>
+      <section class="card" id="s14">
+        <h2><span class="n">14</span>Changes to this policy</h2>
+        <p>We update this page when our practices change and show the date at the top. For material changes we also tell you in the app. The current version is always at <a href="https://postify-official.github.io/wyl-driver-privacy-policy/" target="_blank" rel="noopener">postify-official.github.io/wyl-driver-privacy-policy/</a>.</p>
+      </section>
+      <section class="card" id="s15">
+        <h2><span class="n">15</span>Contact us</h2>
+        <div class="note"><b>Framride (Rehman Nawaz)</b><br>Grevlingvegen 12, 2030 Nannestad, Norway<br><a href="mailto:framride1@gmail.com">framride1@gmail.com</a><br>We aim to reply within 5 working days.</div>
+      </section>
+    </main>
+    <footer>
+      <p>Package <b>com.ride_hailing.driver</b> · Android 8.0+ · © 2026 Framride (Rehman Nawaz)<br>Grevlingvegen 12, 2030 Nannestad, Norway · <a href="mailto:framride1@gmail.com">framride1@gmail.com</a><br><a href="https://postify-official.github.io/wyl-driver-account-deletion/">Account deletion</a></p>
+    </footer>
+  </body>
+</html>
