@@ -79,7 +79,7 @@
     <main>
       <div class="grid">
         <div class="tile"><span class="ic">📍</span><b>Location only while online</b><small>Never collected when you are offline.</small></div>
-        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>No advertising or analytics SDKs.</small></div>
+        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>No advertising or tracking SDKs.</small></div>
         <div class="tile"><span class="ic">🚕</span><b>Driver and fleet</b><small>Independent drivers, fleet drivers and fleet owners.</small></div>
         <div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account.</small></div>
       </div>
@@ -170,6 +170,11 @@
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
           <tr>
+            <td data-label="Category">Crash reports</td>
+            <td data-label="What we collect">If the app crashes, a technical report is sent automatically: the error and its stack trace, your device model, Android version, app version, the technical state of the device and app at that moment, and an anonymous installation ID. We do <b>not</b> attach your name, phone number, email, account ID or location. Reports are sent only from the released app, never from test builds.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Google Firebase Crashlytics</span></td>
+          </tr>
+          <tr>
             <td data-label="Category">Settings &amp; sign-up draft</td>
             <td data-label="What we collect">Language, light/dark theme, the role you used last, whether you accepted the location notice, and an unfinished sign-up form (name, phone, email, date of birth, address, company name, organisation number and invitation code). The draft never includes your password or bank details.</td>
             <td data-label="Where it is held"><span class="tag t-dev">On device</span></td>
@@ -180,7 +185,7 @@
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
         </table>
-        <div class="note"><b>What we do not use:</b> advertising, advertising IDs, analytics or crash-reporting SDKs, or data sales. We do not collect your contacts, photo library, or location while you are offline.</div>
+        <div class="note"><b>What we do not use:</b> advertising, advertising IDs, analytics or tracking SDKs, or data sales. We do not collect your contacts, photo library, or location while you are offline.</div>
       </section>
 
       <section class="card" id="s4">
@@ -193,6 +198,7 @@
           <tr><td data-label="Purpose">Show you on the map, send ride requests, navigate, run trips</td><td data-label="Data">Location, trip data, passenger information</td><td data-label="Legal basis (GDPR)">Contract</td></tr>
           <tr><td data-label="Purpose">Pay you or your fleet, keep accounts, prevent money-laundering and fraud</td><td data-label="Data">Financial data, trips, Stripe data</td><td data-label="Legal basis (GDPR)">Contract; legal obligation; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Trip chat and notifications</td><td data-label="Data">Messages, voice notes, push token</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
+          <tr><td data-label="Purpose">Find and fix crashes and keep the app stable</td><td data-label="Data">Crash reports</td><td data-label="Legal basis (GDPR)">Legitimate interest</td></tr>
           <tr><td data-label="Purpose">Safety, disputes, support and security</td><td data-label="Data">Trip and location data, logs</td><td data-label="Legal basis (GDPR)">Legitimate interest; legal obligation</td></tr>
           <tr><td data-label="Purpose">Use of device location, microphone, camera/photos and notifications</td><td data-label="Data">Device permissions</td><td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td></tr>
         </table>
@@ -210,6 +216,7 @@
         </ul>
         <div class="svc">
           <div><b>Google Firebase</b><small>Authentication (including SMS codes), Firestore database, file storage, Cloud Functions (Belgium), push notifications.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Google Firebase Crashlytics</b><small>Crash and error reports from the released app, used only to find and fix bugs. No name, phone, email, account ID or location is attached.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Google Maps</b><small>Maps in the app. When you tap Navigate, the destination is sent to Google Maps on your device or browser.</small><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Stripe</b><small>Payout accounts for drivers and fleet owners, identity and bank verification, and payments.</small><a href="https://stripe.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Zippopotam.us</b><small>Address helper: only the postal code you type is sent, to look up the city. No name or other data.</small><a href="https://www.zippopotam.us" target="_blank" rel="noopener">Website →</a></div>
@@ -304,6 +311,7 @@
           <tr><td data-label="Data">Fleet invitations</td><td data-label="Kept for">Valid for 7 days. Cancelled or expired invitations are not usable and are deleted when the fleet owner’s account is deleted.</td></tr>
           <tr><td data-label="Data">Last known location</td><td data-label="Kept for">Overwritten as you move; deleted when you go offline (see section 8)</td></tr>
           <tr><td data-label="Data">Chat and voice messages</td><td data-label="Kept for">Messages you sent are deleted with your account. We also delete a chat on request, or earlier if it is no longer needed for a complaint or investigation.</td></tr>
+          <tr><td data-label="Data">Crash reports</td><td data-label="Kept for">Kept by Crashlytics for about 90 days, then deleted automatically. They are anonymous and are not linked to your account.</td></tr>
           <tr><td data-label="Data">Sign-up draft and settings</td><td data-label="Kept for">On your device until you submit, sign out or uninstall</td></tr>
           <tr><td data-label="Data">Deletion record (no personal data)</td><td data-label="Kept for">Kept as proof of deletion</td></tr>
         </table>
@@ -333,7 +341,7 @@
         <h2><span class="n">14</span>Delete your account</h2>
         <p>In the app go to <b>Profile → Delete account</b> (in fleet mode, the Delete account button next to <b>Sign out</b>; also next to Sign out if you are not yet approved), enter your password and confirm. Or email us; see our <a href="https://postify-official.github.io/wyl-driver-account-deletion/" target="_blank" rel="noopener">account deletion page</a>.</p>
         <p><b>Deleted:</b> profile, contact details, photo, documents, emergency contact, location, push tokens, statistics, trip copy, the messages you sent, your fleet if you own one (its vehicles, member list, invitations and statistics), your fleet membership if you drive for one, and your sign-in account. We also try to close your Stripe payout account. Your IBAN is not in our database; Stripe may keep its own records under its legal duties.</p>
-        <p><b>Kept:</b> ride, payment and earnings records the law requires us to keep, with your name, phone, photo and plate removed, plus the anonymous deletion record.</p>
+        <p><b>Kept:</b> ride, payment and earnings records the law requires us to keep, with your name, phone, photo and plate removed, plus the anonymous deletion record. Crash reports are anonymous and not linked to your account, so they are not part of the deletion; they expire on their own (section 11).</p>
         <p><b>Not possible while:</b> a trip is running, earnings or commission are unsettled, your fleet still has other drivers, or your fleet still owes earnings to its drivers (mark them as settled first). A fleet driver cannot delete while the fleet still owes them earnings; ask the owner to settle first. If the same login is also used in the WYL passenger app, only the driver and fleet data is deleted and the login stays.</p>
       </section>
 
