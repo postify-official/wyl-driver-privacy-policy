@@ -84,7 +84,7 @@
         <div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account.</small></div>
       </div>
       <section class="card">
-        <p><b>In plain English:</b> to approve you and run trips we need your identity, documents, vehicle details, payout details and your live location while you are online. We use your vehicle details (seats, model year and fuel type) to decide which ride categories you are offered, and we show you any toll that is part of a fare. If you drive for a fleet, or run one, the fleet owner also sees the driver information, vehicle assignments, trips and earnings described in section 6. Fleet earnings are paid to the fleet owner, not to the fleet driver. We store your data with Google Firebase, send payout details to Stripe, and show passengers only what they need for the trip. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
+        <p><b>In plain English:</b> to approve you and run trips we need your identity, documents, vehicle details, payout details and your live location while you are online. Our team looks at your vehicle details and photos and sets which ride categories you are offered, and we show you any toll that is part of a fare. If you drive for a fleet, or run one, the fleet owner also sees the driver information, vehicle assignments, trips and earnings described in section 6. Fleet earnings are paid to the fleet owner, not to the fleet driver. We store your data with Google Firebase, send payout details to Stripe, and show passengers only what they need for the trip. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
       </section>
 
       <section class="card" id="s1">
@@ -126,7 +126,7 @@
           </tr>
           <tr>
             <td data-label="Category">Vehicle &amp; company details</td>
-            <td data-label="What we collect">Vehicle make, model, year, colour, fuel type, seats, registration plate and vehicle photos (front, back, left, right, interior). From the seats, year and fuel type we work out which <b>ride categories</b> the vehicle qualifies for (for example Eco, Premium, Priority, XL and Electric); our team can also set or change a vehicle’s categories. For fleet owners: company name, organisation number, the list of fleet vehicles with their review status and which driver each is assigned to.</td>
+            <td data-label="What we collect">Vehicle make, model, year, colour, fuel type, seats, registration plate and vehicle photos (front, back, left, right, interior). When our team reviews your application, it looks at these details and the vehicle photos and sets which <b>ride categories</b> the vehicle is approved for (Eco, Premium, Priority, XL and Electric). We can change the categories later, for example after a new review. If no categories have been set, we use a default worked out from the seats, year and fuel type. For fleet owners: company name, organisation number, the list of fleet vehicles with their review status and which driver each is assigned to.</td>
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
           <tr>
@@ -194,7 +194,7 @@
           <tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR)</th></tr>
           <tr><td data-label="Purpose">Create and secure your account; verify your phone and identity</td><td data-label="Data">Account, phone, documents</td><td data-label="Legal basis (GDPR)">Contract; legal obligation (taxi licensing)</td></tr>
           <tr><td data-label="Purpose">Approve drivers, fleets and vehicles</td><td data-label="Data">Documents, vehicle and company details</td><td data-label="Legal basis (GDPR)">Legal obligation; legitimate interest (safety)</td></tr>
-          <tr><td data-label="Purpose">Work out which ride categories you are offered</td><td data-label="Data">Vehicle seats, year and fuel type; categories set by our team</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
+          <tr><td data-label="Purpose">Decide which ride categories your vehicle is approved for</td><td data-label="Data">Vehicle details and photos; the categories our team sets</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Run fleets: invitations, vehicle assignment, showing drivers, trips and earnings to the fleet owner, settlement tracking</td><td data-label="Data">Fleet records, trip data, earnings</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Show you on the map, send ride requests, navigate, run trips</td><td data-label="Data">Location, trip data, passenger information</td><td data-label="Legal basis (GDPR)">Contract</td></tr>
           <tr><td data-label="Purpose">Work out any toll that applies to a trip, show it to you and record it with the trip and your earnings</td><td data-label="Data">Pickup and drop-off locations, route, toll amount</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
@@ -204,7 +204,7 @@
           <tr><td data-label="Purpose">Safety, disputes, support and security</td><td data-label="Data">Trip and location data, logs</td><td data-label="Legal basis (GDPR)">Legitimate interest; legal obligation</td></tr>
           <tr><td data-label="Purpose">Use of device location, microphone, camera/photos and notifications</td><td data-label="Data">Device permissions</td><td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td></tr>
         </table>
-        <p><b>Automatic matching.</b> Ride requests are offered automatically to eligible, free drivers who are online and within <b>15 km</b> of the pickup, nearest first. You are eligible for a ride only if your vehicle serves the ride’s <b>category</b>. Categories are worked out from your vehicle’s seats, model year and fuel type (higher categories also serve the lower ones, and every driver serves Eco), or are set by our team. A fleet driver is eligible only while the fleet is active, they have been verified, a vehicle has been assigned to them and they are not suspended. This decides who receives an offer; you may decline, and it has no legal effect on you. A person can review any decision on request, including which categories your vehicle is offered.</p>
+        <p><b>Automatic matching.</b> Ride requests are offered automatically to eligible, free drivers who are online and within <b>15 km</b> of the pickup, nearest first. You are eligible for a ride only if your vehicle serves the ride’s <b>category</b>. Categories are set by our team when it reviews your vehicle details and photos (higher categories also serve the lower ones, and every driver serves Eco). Until categories have been set, a default worked out from your vehicle’s seats, model year and fuel type is used. The categories are decided by a person, not by an automated judgement of your photos. A fleet driver is eligible only while the fleet is active, they have been verified, a vehicle has been assigned to them and they are not suspended. This decides who receives an offer; you may decline, and it has no legal effect on you. A person can review any decision on request, including which categories your vehicle is offered.</p>
         <p><b>Tolls.</b> When a passenger books, we check whether the route is subject to a city toll and add the amount to the fare. You see the toll included in the ride offer, the active trip and your earnings. See section 5 for the service we use to find the toll zone.</p>
       </section>
 
@@ -356,7 +356,7 @@
       <section class="card" id="s16">
         <h2><span class="n">16</span>Changes to this policy</h2>
         <p>We update this page when our practices change and show the date at the top. For material changes, such as adding a new service provider or a new way your data is shared, we also tell you in the app before the change starts. The current version is always at <a href="https://postify-official.github.io/wyl-driver-privacy-policy/" target="_blank" rel="noopener">postify-official.github.io/wyl-driver-privacy-policy/</a>.</p>
-        <p><b>What changed on 15 December 2026:</b> we added ride categories (how your vehicle’s seats, year and fuel type decide which rides you are offered), city tolls (shown in ride offers, trips and earnings, and recorded with trips), and Kartverket as a service provider for toll-zone lookups.</p>
+        <p><b>What changed on 15 December 2026:</b> we added ride categories (our team reviews your vehicle details and photos and sets which rides you are offered), city tolls (shown in ride offers, trips and earnings, and recorded with trips), and Kartverket as a service provider for toll-zone lookups.</p>
       </section>
 
       <section class="card" id="s17">
